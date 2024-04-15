@@ -15,7 +15,7 @@ A continuación se encuentra el documento de pruebas de carga del proyecto:
 // TODO: Agregar contenido
 
 ## Videos
-- Entrega 1 // TODO
+- [Entrega1:Video](https://youtu.be/7Lknv5NlOlw)
 
 ## Colección de Postman
 
