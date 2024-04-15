@@ -12,7 +12,8 @@ A continuación se encuentra el documento de arquitectura del proyecto:
 
 A continuación se encuentra el documento de pruebas de carga del proyecto:
 
-// TODO: Agregar contenido
+[E1-Plan de análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/14977824/E1-Plan.de.analisis.de.capacidad.pdf)
+
 
 ## Videos
 - [Entrega1:Video](https://youtu.be/7Lknv5NlOlw)
