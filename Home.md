@@ -4,7 +4,7 @@
 
 A continuación se encuentra el documento de arquitectura del proyecto:
 
-
+// TODO: Cambiar documento al de la entrega 2
 [E1-Arquitectura de la aplicación.pdf](https://github.com/ncarvajalc/EntregaCloud/files/14973486/E1-Arquitectura.de.la.aplicacion.pdf)
 
 
@@ -12,7 +12,8 @@ A continuación se encuentra el documento de arquitectura del proyecto:
 
 A continuación se encuentra el documento de pruebas de carga del proyecto:
 
-[E1-Plan de análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/14977824/E1-Plan.de.analisis.de.capacidad.pdf)
+// TODO: Cambiar documento al de la entrega 2
+[E2-Plan de análisis de capacidad.pdf]()
 
 
 ## Videos
