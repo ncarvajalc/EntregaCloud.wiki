@@ -12,11 +12,14 @@ A continuación se encuentra el documento de arquitectura del proyecto:
 
 A continuación se encuentra el documento de pruebas de carga del proyecto:
 
-// TODO: Cambiar documento al de la entrega 2
-[E2-Plan de análisis de capacidad.pdf]()
+[E2-Plan de análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15046349/E2-Plan.de.analisis.de.capacidad.pdf)
 
+## Documento de análisis de capacidad
+
+[E2-Análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15046358/E2-Analisis.de.capacidad.pdf)
 
 ## Videos
+//TODO: Cambiar a video entrega 2
 - [Entrega1:Video](https://youtu.be/7Lknv5NlOlw)
 
 ## Colección de Postman
