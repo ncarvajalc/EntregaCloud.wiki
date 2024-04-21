@@ -4,8 +4,8 @@
 
 A continuación se encuentra el documento de arquitectura del proyecto:
 
-// TODO: Cambiar documento al de la entrega 2
-[E1-Arquitectura de la aplicación.pdf](https://github.com/ncarvajalc/EntregaCloud/files/14973486/E1-Arquitectura.de.la.aplicacion.pdf)
+[E2-Arquitectura de la aplicación.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15053321/E2-Arquitectura.de.la.aplicacion.pdf)
+
 
 
 ## Documento de pruebas de carga
