@@ -17,8 +17,8 @@ A continuación se encuentra el documento de pruebas de carga del proyecto:
 [E2-Análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15046358/E2-Analisis.de.capacidad.pdf)
 
 ## Videos
-//TODO: Cambiar a video entrega 2
-- [Entrega1:Video](https://youtu.be/7Lknv5NlOlw)
+
+- [Entrega2:Video](https://youtu.be/71YpB9W97zs)
 
 ## Colección de Postman
 
