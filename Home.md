@@ -25,7 +25,7 @@ A continuación se encuentra el documento de pruebas de carga del proyecto:
 
 ## Videos
 
-- [Entrega2:Video](https://youtu.be/71YpB9W97zs)
+- [Entrega 3: Video](https://youtu.be/vw6jpMszz9M)
 
 ## Colección de Postman
 
