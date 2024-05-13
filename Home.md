@@ -36,7 +36,7 @@ Aclaraciones:
 * En _Create Task for User 1_ y _Create Task 2 for User 1_, si no te sale en el Body un archivo de tipo .mp4, puedes subir algún video que tengas en tu computador.
 * En _Create Task invalid file type_, si no te sale en el Body un archivo de tipo .json, puedes subir algún archivo diferente a un video que tengas en tu computador.
 
-[Entrega 3 Cloud Grupo 6.postman_collection.json](https://github.com/ncarvajalc/EntregaCloud/files/15054433/Entr2ega.Cloud.Grupo.6.postman_collection.json)
+[Entrega 4 Cloud Grupo 6.postman_collection.json](https://github.com/ncarvajalc/EntregaCloud/files/15054433/Entr2ega.Cloud.Grupo.6.postman_collection.json)
 
 ![image](https://github.com/ncarvajalc/EntregaCloud/assets/79645972/4c9a3371-a0f8-4033-8749-52abf58ae218)
 
