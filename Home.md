@@ -19,12 +19,16 @@ A continuación se encuentra el documento de pruebas de carga del proyecto:
 
 [E3-Plan de análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15210656/E3-Plan.de.analisis.de.capacidad.pdf)
 
+[E4-Plan de análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15289750/E4-Plan.de.analisis.de.capacidad.pdf)
+
 
 ## Documento de análisis de capacidad
 
 [E2-Análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15046358/E2-Analisis.de.capacidad.pdf)
 
 [E3-Análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15210662/E3-Analisis.de.capacidad.pdf)
+
+[E4-Análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15289747/E4-Analisis.de.capacidad.pdf)
 
 
 
