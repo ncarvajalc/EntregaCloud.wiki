@@ -8,6 +8,8 @@ A continuación se encuentra el documento de arquitectura del proyecto:
 
 [E3-Arquitectura de la aplicación.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15215076/E3-Arquitectura.de.la.aplicacion.pdf)
 
+[E4-Arquitectura de la aplicación.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15289393/E4-Arquitectura.de.la.aplicacion.pdf)
+
 
 ## Documento de pruebas de carga
 
