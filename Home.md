@@ -7,7 +7,8 @@ A continuación se encuentra el documento de arquitectura del proyecto:
 
 [E4-Arquitectura de la aplicación.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15289393/E4-Arquitectura.de.la.aplicacion.pdf)
 
-[E5-Arquitectura de la aplicación.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15449874/E5-Arquitectura.de.la.aplicacion.1.pdf)
+[E5-Arquitectura de la aplicación.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15449937/E5-Arquitectura.de.la.aplicacion.pdf)
+
 
 
 ## Documento de pruebas de carga
@@ -16,12 +17,15 @@ A continuación se encuentra el documento de pruebas de carga del proyecto:
 
 
 [E4-Plan de análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15289750/E4-Plan.de.analisis.de.capacidad.pdf)
+[E5-Plan de análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15449938/E5-Plan.de.analisis.de.capacidad.pdf)
+
 
 
 ## Documento de análisis de capacidad
 
 
 [E4-Análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15289747/E4-Analisis.de.capacidad.pdf)
+[E5-Análisis de capacidad.pdf](https://github.com/ncarvajalc/EntregaCloud/files/15449939/E5-Analisis.de.capacidad.pdf)
 
 
 
